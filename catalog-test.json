@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "serial": 4,
+  "serial": 6,
   "made": "2027-01-01",
   "home": "",
   "places": {"files": "https://raw.githubusercontent.com/scl962Chesser/puzzle-updates/main/", "films": "https://raw.githubusercontent.com/scl962Chesser/puzzle-updates/main/films/", "games": "https://raw.githubusercontent.com/scl962Chesser/puzzle-updates/main/games/"},
@@ -129,5 +129,5 @@
     {"id": "N80", "version": 1, "name": "Lacul Sărat", "category": 8, "video": false, "size": [1254, 1254], "inner": [0.1667, 0, 0.6667], "pack": 1, "en": "The salt lake", "files": [{"path": "pictures/N80-thumb.jpg", "from": "files", "name": "puzzles/N80/thumb.jpg", "size": 57275, "sha256": "d5c9615ceba2ae36d3ad34f6e49f2aa0396a4290b2f5ec4ec971d22bdb4949a3"}, {"path": "pictures/N80-puzzle.webp", "from": "files", "name": "puzzles/N80/puzzle.webp", "size": 327680, "sha256": "7beec0de22c9fd19e5149f37336c252f4739190a1b4683f232a735ec8409ae5a"}, {"path": "pictures/N80-picture.webp", "from": "files", "name": "puzzles/N80/picture.webp", "size": 322800, "sha256": "17b1b6d86532d8a7878b1940edd595e6f2a371b5f6e54296eb019fb4068ab053"}]}
   ],
   "shop": [],
-  "game": {"number": 16, "needs": 15, "path": "game.zip", "from": "games", "name": "game-16.zip", "size": 940909, "sha256": "d9c2606812f4a4a7730c7808bb4dfa8fed910d37eaa847f48ee35b0b86e8de5b"}
+  "game": {"number": 16, "needs": 14, "path": "game.zip", "from": "games", "name": "game-16.zip", "size": 940909, "sha256": "d9c2606812f4a4a7730c7808bb4dfa8fed910d37eaa847f48ee35b0b86e8de5b"}
 }
